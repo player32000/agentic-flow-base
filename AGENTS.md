@@ -8,6 +8,27 @@ Antes de usar esta plantilla en un proyecto nuevo, leé `docs/glosario-plantilla
 ahí está definido cada término técnico que aparece abajo, con su "qué es / qué no es /
 cuándo aplica", para que no quede a interpretación libre del agente.
 
+## Escala según tamaño del proyecto
+
+No todas las reglas pesan igual en un script de un fin de semana que en un sistema
+con varios colaboradores. Antes de empezar, declarar la escala en `docs/stack.md`:
+
+- **Chico** (prototipo, script personal, prueba de concepto): Fases 0, 1 y 4
+  completas. ADR solo para decisiones que de verdad serían caras de revertir
+  (ej. elegir base de datos). Auditoría de seguridad liviana (manejo de
+  secretos y de archivos), sin subagente dedicado — una revisión propia del
+  diff alcanza.
+- **Mediano** (proyecto con uso real, un colaborador más o pensado para durar):
+  todas las fases como están escritas abajo, ADR para cualquier decisión de
+  stack o arquitectura, auditoría con subagente de solo lectura.
+- **Grande** (varios colaboradores, producción, datos sensibles): todas las
+  fases + ADR por cualquier decisión reversible, no solo las caras + auditoría
+  de seguridad completa según la tabla de aplicabilidad.
+
+Esta escala es una decisión explícita, no un supuesto — se anota en
+`docs/decisiones.md` igual que cualquier otra, y se puede subir de escala a
+mitad de proyecto si crece (nunca bajarla "para ir más rápido" sin anotarlo).
+
 ---
 
 ## 0. Reglas de operación (no negociables, para todo proyecto)

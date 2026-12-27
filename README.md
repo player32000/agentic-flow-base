@@ -31,6 +31,17 @@ de forma no lineal mientras se describen.
 | `docs/decisiones.md` | ADRs — el "por qué" de cada decisión | Continuo, desde Fase 2 |
 | `.github/PULL_REQUEST_TEMPLATE.md` | Checklist de cierre de ciclo, aplicado a cada PR | Fase 5 |
 
+## Ejemplo resuelto
+
+`docs/ejemplo/` muestra un caso ficticio chico ya completado (origen, historia
+y ADR), para ver el nivel de detalle esperado antes de escribir el tuyo.
+
+## Escala según el proyecto
+
+No todas las reglas pesan igual en un script de un fin de semana que en un
+sistema con colaboradores — ver la sección "Escala según tamaño del proyecto"
+al inicio de `AGENTS.md` antes de aplicar ADR y auditorías al pie de la letra.
+
 ## Qué NO incluye esta plantilla
 
 No incluye lógica de ningún proyecto particular. Los ejemplos de patrones de
