@@ -6,7 +6,7 @@ la Fase 0 existe y se trata distinto al resto.
 
 Antes de usar esta plantilla en un proyecto nuevo, leé `docs/glosario-plantilla.md`:
 ahí está definido cada término técnico que aparece abajo, con su "qué es / qué no es /
-cuándo aplica", para que no quede a interpretación libre del agente.
+cuándo aplica", para que no quede a interpretación libre.
 
 ## Escala según tamaño del proyecto
 
@@ -49,6 +49,15 @@ mitad de proyecto si crece (nunca bajarla "para ir más rápido" sin anotarlo).
 - La responsabilidad final del PR, arquitectura y seguridad es humana.
 - Idioma de los artefactos: **español** (`docs/`, commits, nombres de archivo),
   salvo identificadores de código, que siguen la convención del lenguaje/stack.
+
+## Verificación humana entre fases
+
+`docs/checklist-verificacion.md` es un control para la persona, no para el agente.
+Antes de proponer avanzar a la fase siguiente o a la historia siguiente, el agente
+le recuerda a la persona que revise la sección correspondiente y facilita la
+verificación mostrando evidencia concreta (por ejemplo, el diff exacto o los
+resultados de los comandos ejecutados). El agente no marca esa checklist por la
+persona ni presenta sus propias afirmaciones como evidencia de que se completó.
 
 ---
 

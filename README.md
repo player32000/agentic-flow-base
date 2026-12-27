@@ -13,7 +13,10 @@ de forma no lineal mientras se describen.
    alta, no para construir.
 3. Cuando sientas que la idea maduró, decilo explícitamente y pasá a
    `docs/spec.md` (Fase 2 de `AGENTS.md`).
-4. El resto del flujo (`qa.md`, `stories.md`, `stack.md`, Walking Skeleton,
+4. Antes de pasar de fase o de historia, usá
+   `docs/checklist-verificacion.md`: es para tu revisión, no para que el agente
+   la marque por vos.
+5. El resto del flujo (`qa.md`, `stories.md`, `stack.md`, Walking Skeleton,
    ciclo por historia) sigue el orden de `AGENTS.md`.
 
 ## Orden de lectura de los documentos
@@ -22,6 +25,7 @@ de forma no lineal mientras se describen.
 |---|---|---|
 | `AGENTS.md` | El flujo completo, fase por fase | Se lee siempre primero |
 | `docs/glosario-plantilla.md` | Qué significa cada término técnico que usa `AGENTS.md`, y cuándo aplica o no | Se consulta antes de la Fase 3, y cada vez que haya duda |
+| `docs/checklist-verificacion.md` | Verificación humana con evidencia antes de avanzar de fase o historia | La persona la revisa en cada punto de control |
 | `docs/00-origen.md` | La idea, en palabras originales, según va creciendo | Fase 1 — vivo hasta que se congela |
 | `docs/glosario-proyecto.md` | Términos del dominio del proyecto (no de ingeniería) | Fase 1 — vivo |
 | `docs/spec.md` | Problema, usuario, alcance — derivado del origen | Fase 2 |
